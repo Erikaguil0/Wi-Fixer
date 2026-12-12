@@ -14,8 +14,9 @@ A simple Bash script to create and toggle a **WPA2 Wi-Fi hotspot** on Linux for 
 - **Linux** with **NetworkManager** (`nmcli`) and **Bash**
 - **Optional (for hardware names):** `pciutils` (`lspci`) and `usbutils` (`lsusb`)
 - A Wi-Fi adapter (and driver) that supports **AP (Access Point)** mode
+- An acces to internet, a second wifi interface, or other internet source.
 
-> **Important:** This script relies on `NetworkManager`. Without it, the script will fail.
+> **Important:** This script relies on `NetworkManager`. Without it, the script will fail. During the process, NetworkManager restart. Don't do update, or downloads when you start or end the program.
 
 ## Usage
 
